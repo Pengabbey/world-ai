@@ -1,0 +1,1 @@
+{"name":"earth-model-tests","private":true,"scripts":{"test":"node run.js"},"dependencies":{"puppeteer-core":"*","@sparticuz/chromium":"*","three":"0.128.0"}}
